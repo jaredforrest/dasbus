@@ -123,7 +123,7 @@ class DBusServerTestCase(unittest.TestCase):
             <interface name="Interface" />
         </node>
         """)
-        self.message_bus.connection.register_object.assert_called()
+        self.message_bus.connection.register_object_with_closures2.assert_called()
 
         self.handler.disconnect_object()
         self.message_bus.connection.unregister_object.assert_called()

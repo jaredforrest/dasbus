@@ -75,7 +75,7 @@ class GLibServer(object):
             )
 
         for interface_info in node_info.interfaces:
-            registration_id = connection.register_object(
+            registration_id = connection.register_object_with_closures2(
                 object_path,
                 interface_info,
                 method_call_closure,
